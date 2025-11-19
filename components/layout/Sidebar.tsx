@@ -75,7 +75,7 @@ export function Sidebar({ open, onClose }: SidebarProps) {
         className={`
           fixed top-0 left-0 z-50 h-full w-72 bg-card border-r border-border/50
           transition-transform duration-300 ease-in-out
-          lg:sticky lg:translate-x-0
+          lg:fixed lg:translate-x-0
           ${open ? "translate-x-0" : "-translate-x-full"}
         `}
       >
